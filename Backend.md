@@ -18,4 +18,18 @@ spring restful service mapping table
 
 >**/demo**  
 `Description` Use old demo service url.  
-`Alert` This is not a service interface, and will be replaced in future version.  
+`Alert` This is not a service interface, and will be aborted in future version.  
+>>**/prod/queryParkListById**  
+`Description` Return park list that queried by park name.  
+`Parameters` name.  
+`Alert` It will be aborted in future version.  
+>>**/prod/queryParkInformationById**  
+`Description` Return park information that queried by park id.  
+`Parameters` id.  
+`Alert` It will be aborted in future version.  
+>>**/prod/queryLandInformation**  
+`Description` Return beihai mock land geometry.  
+`Parameters` none.  
+`Alert` It will be aborted in future version.  
+>>**/prod/queryAggregate···**
+`Alert` It has been aborted in version test-2.0.
