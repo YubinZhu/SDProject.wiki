@@ -14,7 +14,10 @@ spring restful service mapping table
 `Parameters` name.  
 **/prod/queryCompanyInformation**  
 `Description` Return company specified information that queried by company id.  
-`Parameters` id.
+`Parameters` id.  
+**/prod/queryCompanyHeatmap**  
+`Description` Return density heatmap of all companies.  
+`Parameters` none.  
 
 >**/demo**  
 `Description` Use old demo service url.  
