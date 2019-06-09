@@ -1,23 +1,42 @@
 spring restful service mapping table
 --
+>**/category**  
+`Description` Handle query company category.  
+`Alert` This is not a service interface.
+>>**/category/qingdao**  
+`Description` Return qingdao company ent_label and ent_industry category.  
+`Parameters` none.  
+
+>**/coordinates**  
+`Description` Handle query company coordinates.  
+`Alert` This is not a service interface.
+>>**/coordinates/qingdao**  
+`Description` Return qingdao company coordinates, can be filtered by label and industry category option.  
+`Parameters` label (optional), industry (optional).  
+
 >**/prod**  
 `Description` Use production service url.  
-`Alert` This is not a service interface.  
+`Alert` This is not a service interface, and will be aborted in future version. 
 >>**/prod/queryCompanyCategory**  
 `Description` Return company ent_label and ent_industry category.  
 `Parameters` none.  
+`Alert` It will be aborted in future version.  
 **/prod/queryCompanyCoordinates**  
 `Description` Return company coordinates.  
 `Parameters` label (optional), industry (optional).  
+`Alert` It will be aborted in future version.  
 **/prod/queryCompanyList**  
 `Description` Return company list that queried by company name.  
 `Parameters` name.  
+`Alert` It will be aborted in future version.  
 **/prod/queryCompanyInformation**  
 `Description` Return company specified information that queried by company id.  
 `Parameters` id.  
+`Alert` It will be aborted in future version.  
 **/prod/queryCompanyHeatmap**  
 `Description` Return density heatmap of all companies.  
 `Parameters` none.  
+`Alert` It will be aborted in future version.  
 
 >**/demo**  
 `Description` Use old demo service url.  
