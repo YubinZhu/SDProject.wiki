@@ -1,4 +1,4 @@
-spring restful service mapping table
+Spring restful service interface (for version test-0.3)
 --
 >**/category**  
 `Description` Handle query company category.  
@@ -13,6 +13,9 @@ spring restful service mapping table
 >>**/coordinates/qingdao**  
 `Description` Return qingdao company coordinates, can be filtered by label and industry category option.  
 `Parameters` label (optional), industry (optional).  
+
+Unrecommended interfaces (for version test-0.2 or older)
+--
 
 >**/prod**  
 `Description` Use production service url.  
