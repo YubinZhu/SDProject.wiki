@@ -13,6 +13,39 @@ Spring restful service interface (for version test-0.3)
 >>**/coordinates/qingdao**  
 `Description` Return qingdao company coordinates, can be filtered by label and industry category option.  
 `Parameters` label (optional), industry (optional).  
+>>**/coordinates/listed**  
+`Description` Return listed company coordinates.
+`Parameters` none.
+
+>**/list**  
+`Description` Handle query company coordinates.  
+`Alert` This is not a service interface.
+>>**/list/qingdao**  
+`Description` Return qingdao company list that queried by company name.  
+`Parameters` name.  
+>>**/list/listed**  
+`Description` Return listed company list that queried by company name.  
+`Parameters` name.  
+
+>**/information**  
+`Description` Handle query company coordinates.  
+`Alert` This is not a service interface.
+>>**/information/qingdao**  
+`Description` Return qingdao company specified information that queried by company id.  
+`Parameters` id.  
+>>**/information/listed**  
+`Description` Return listed company specified information that queried by company id.  
+`Parameters` id.  
+
+>**/heatmap**  
+`Description` Handle query company coordinates.  
+`Alert` This is not a service interface.
+>>**/heatmap/qingdao**  
+`Description` Return density heatmap of all qingdao companies.  
+`Parameters` none.  
+>>**/heatmap/listed**  
+`Description` Return density heatmap of all listed companies.  
+`Parameters` none. 
 
 Unrecommended interfaces (for version test-0.2 or older)
 --
