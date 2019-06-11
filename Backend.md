@@ -18,7 +18,7 @@ Spring restful service interface (for version test-0.3)
 `Parameters` none.
 
 >**/list**  
-`Description` Handle query company coordinates.  
+`Description` Handle query company list.  
 `Alert` This is not a service interface.
 >>**/list/qingdao**  
 `Description` Return qingdao company list that queried by company name.  
@@ -28,7 +28,7 @@ Spring restful service interface (for version test-0.3)
 `Parameters` name.  
 
 >**/information**  
-`Description` Handle query company coordinates.  
+`Description` Handle query company information.  
 `Alert` This is not a service interface.
 >>**/information/qingdao**  
 `Description` Return qingdao company specified information that queried by company id.  
@@ -38,7 +38,7 @@ Spring restful service interface (for version test-0.3)
 `Parameters` id.  
 
 >**/heatmap**  
-`Description` Handle query company coordinates.  
+`Description` Handle query company heatmap.  
 `Alert` This is not a service interface.
 >>**/heatmap/qingdao**  
 `Description` Return density heatmap of all qingdao companies.  
