@@ -14,7 +14,7 @@ Spring restful service interface (for version test-0.3)
 `Description` Return qingdao company coordinates, can be filtered by label and industry category option.  
 `Parameters` label (optional), industry (optional).  
 >>**/coordinates/listed**  
-`Description` Return listed company coordinates.
+`Description` Return listed company coordinates.  
 `Parameters` none.
 
 >**/list**  
