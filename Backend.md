@@ -6,6 +6,9 @@ Spring restful service interface (for version test-0.3)
 >>**/category/qingdao**  
 `Description` Return qingdao company ent_label and ent_industry category.  
 `Parameters` none.  
+>>**/category/listed**  
+`Description` Return listed company industry_type category.  
+`Parameters` none.  
 
 >**/coordinates**  
 `Description` Handle query company coordinates.  
@@ -15,7 +18,7 @@ Spring restful service interface (for version test-0.3)
 `Parameters` label (optional), industry (optional).  
 >>**/coordinates/listed**  
 `Description` Return listed company coordinates.  
-`Parameters` none.
+`Parameters` type (optional).
 
 >**/list**  
 `Description` Handle query company list.  
