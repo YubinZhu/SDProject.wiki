@@ -17,7 +17,7 @@ Spring restful service interface (for version test-0.3)
 `Description` Return qingdao company coordinates, can be filtered by label and industry category option.  
 `Parameters` label (optional), industry (optional).  
 >>**/coordinates/listed**  
-`Description` Return listed company coordinates, can be filtered by company type, province and city.  
+`Description` Return listed company coordinates, can be filtered by company type, province and city option.  
 `Parameters` type (optional), province (optional), city (optional).
 
 >**/list**  
@@ -47,7 +47,7 @@ Spring restful service interface (for version test-0.3)
 `Description` Return density heatmap of all qingdao companies.  
 `Parameters` none.  
 >>**/heatmap/listed**  
-`Description` Return density heatmap of all listed companies, can be filtered by company type, province and city.  
+`Description` Return density heatmap of all listed companies, can be filtered by company type, province and city option.  
 `Parameters` type (optional), province (optional), city (optional). 
 
 Unrecommended interfaces (for version test-0.2 or older)
