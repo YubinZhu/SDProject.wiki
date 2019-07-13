@@ -1,4 +1,4 @@
-Spring restful service interface (for version test-0.3)
+Aborted API (for version test-0.4 or older)
 --
 >**/category**  
 `Description` Handle query company category.  
@@ -50,7 +50,7 @@ Spring restful service interface (for version test-0.3)
 `Description` Return density heatmap of all listed companies, can be filtered by company type, province and city option.  
 `Parameters` type (optional), province (optional), city (optional). 
 
-Unrecommended interfaces (for version test-0.2 or older)
+version test-0.2
 --
 
 >**/prod**  
