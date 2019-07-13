@@ -1,3 +1,21 @@
+Spring Restful Service API (for version test-0.5)
+--
+>**listed**  
+>>**listed/category**  
+>>**listed/coordinates**  
+>>**listed/list**  
+>>**listed/information**  
+>>**listed/heatmap**  
+>>**listed/location**  
+>>**listed/statistic**  
+
+>**shandong**  
+>>**shandong/category**  
+>>**shandong/coordinates**  
+>>**shandong/list**  
+>>**shandong/information**  
+>>**shandong/heatmap**  
+
 Aborted API (for version test-0.4 or older)
 --
 >**/category**  
