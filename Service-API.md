@@ -6,7 +6,7 @@ Spring Restful Service API (for version test-0.5)
 >>**listed/list**  
 >>**listed/information**  
 >>**listed/heatmap**  
->>**listed/location**  
+>>**listed/geo**  
 >>**listed/statistic**  
 
 >**shandong**  
