@@ -8,6 +8,7 @@ Spring Restful Service API (for version test-0.5)
 >>**listed/heatmap**  
 >>**listed/geo**  
 >>**listed/statistic**  
+>>**listed/all**  
 
 >**shandong**  
 >>**shandong/category**  
