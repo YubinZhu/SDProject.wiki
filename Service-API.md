@@ -22,8 +22,8 @@ Spring Restful Service API (for version test-0.5)
 `Notice` **not work in prod env**.  
 >>**listed/statistic**  
 `Parameters` type(optional), province(optional), city(optional), agg(optional, default is avg), histogram(optional, default is false).  
-`Examples` [?province=上海市&agg=max&histogram=true](http://100.64.137.141:8082/listed/statistic?province=上海市&agg=max&histogram=true)  
-`Examples` [?province=上海市&type=金融&agg=min](http://100.64.137.141:8082/listed/statistic?province=上海市&type=金融&agg=min)  
+`Examples` [?province=上海&agg=max&histogram=true](http://100.64.137.141:8082/listed/statistic?province=上海&agg=max&histogram=true)  
+`Examples` [?province=上海&type=金融&agg=min](http://100.64.137.141:8082/listed/statistic?province=上海&type=金融&agg=min)  
 `Notice` **recommend using income, tax, profit**.  
 >>**listed/all**  
 `Parameters` limit(optional), offset(optional).  
