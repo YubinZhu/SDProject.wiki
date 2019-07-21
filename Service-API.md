@@ -19,7 +19,6 @@ Spring Restful Service API (for version test-0.5)
 >>**listed/geo**  
 `Parameters` address.  
 `Examples` [?address=同济大学](http://100.64.137.141:8082/listed/geo?address=同济大学)  
-`Notice` **not work in prod env**.  
 >>**listed/statistic**  
 `Parameters` type(optional), province(optional), city(optional), agg(optional, default is avg), histogram(optional, default is false).  
 `Examples` [?province=上海&histogram=true&agg=max](http://100.64.137.141:8082/listed/statistic?province=上海&histogram=true&agg=max)  
