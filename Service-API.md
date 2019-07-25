@@ -36,6 +36,21 @@ Spring Restful Service API (for version test-0.5)
 >>**shandong/information**  
 >>**shandong/heatmap**  
 
+
+>**digital**  
+>>**digital/category**  
+>>**digital/coordinates**  
+>>**digital/list**  
+>>**digital/information**  
+>>**digital/heatmap**  
+
+>**digitalpark**  
+>>**digitalpark/category**  
+>>**digitalpark/coordinates**  
+>>**digitalpark/list**  
+>>**digitalpark/information**  
+>>**digitalpark/heatmap**  
+
 Aborted API (for version test-0.4 or older)
 --
 >**/category**  
