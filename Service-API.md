@@ -22,8 +22,8 @@ Spring Restful Service API (for version test-0.5)
 `Examples` [?address=深圳湾科技生态园](http://100.64.137.141:8082/listed/geo?address=深圳湾科技生态园)  
 >>**listed/statistic**  
 `Parameters` type(optional), province(optional), city(optional), agg(optional, default is avg), histogram(optional, default is false).  
-`Examples` [?province=上海&histogram=true&agg=max](http://100.64.137.141:8082/listed/statistic?province=上海&histogram=true&agg=max)  
-`Examples` [?province=上海&type=金融&agg=min](http://100.64.137.141:8082/listed/statistic?province=上海&type=金融&agg=min)  
+`Examples` [?province=上海市&histogram=true&agg=max](http://100.64.137.141:8082/listed/statistic?province=上海市&histogram=true&agg=max)  
+`Examples` [?province=上海市&type=金融&agg=min](http://100.64.137.141:8082/listed/statistic?province=上海市&type=金融&agg=min)  
 `Notice` **recommend using income, tax, profit**.   
 >>**listed/all**  
 `Parameters` limit(optional), offset(optional).  
