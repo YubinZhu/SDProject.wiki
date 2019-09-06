@@ -106,6 +106,24 @@ Spring Restful Service API (for version test-0.5)
 `Examples` [?id=1](http://100.64.137.141:8082/fivehundred/information?id=1)      
 >>**fivehundred/heatmap**  
 `Parameters` none.     
-   
+
+>**geometry**    
+>>**geometry/geo**  
+`Paramaters` address.     
+`Examples` [?address=同济大学](http://100.64.137.141:8082/geometry/geo?address=同济大学)  
+>>**geometry/default**    
+`Paramaters` none.   
+>>**geometry/district**    
+`Paramaters` province(optional), city(optional), district(optional), level(optional).   
+`Examples` [?province=河北省&level=province](http://100.64.137.141:8082/geometry/district?province=河北省&level=city)  
+`Examples` [?province=河北省&city=唐山市&level=city](http://100.64.137.141:8082/geometry/district?province=河北省&city=唐山市&level=city)     
+`Examples` [?province=河北省&city=唐山市&district=迁西县&level=district](http://100.64.137.141:8082/geometry/district?province=河北省&city=唐山市&district=迁西县&level=district)  
+>>**geometry/relation**  
+`Paramaters` keyword.      
+`Examples` [?keyword=河北省](http://100.64.137.141:8082/geometry/relation?keyword=河北省)  
+
+ 
+    
+
       
     
