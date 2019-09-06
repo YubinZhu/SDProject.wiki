@@ -31,22 +31,81 @@ Spring Restful Service API (for version test-0.5)
 
 >**shandong**  
 >>**shandong/category**  
+`Parameters` none.  
 >>**shandong/coordinates**  
+`Parameters` city(optional), county(optional).   
+`Examples` [?city=青岛市&county=市北区](http://100.64.137.141:8082/shandong/coordinates?city=青岛市&county=市北区)  
 >>**shandong/list**  
+`Paramaters` name.   
+`Examples` [?name=有限公司](http://100.64.137.141:8082/shandong/list?name=有限公司)  
+`Notice` limit 20.     
 >>**shandong/information**  
+`Paramaters` id.  
+`Examples` [?id=1](http://100.64.137.141:8082/shandong/information?id=1)       
 >>**shandong/heatmap**  
+`Parameters` city(optional), county(optional).  
+`Examples` [?city=青岛市&county=市北区](http://100.64.137.141:8082/shandong/heatmap?city=青岛市&county=市北区)           
 
-
->**digital**  
+>**digital**    
 >>**digital/category**  
+`Parameters` none.   
 >>**digital/coordinates**  
+`Parameters` city(optional), county(optional).   
+`Examples` [?city=青岛市&county=市北区](http://100.64.137.141:8082/digital/coordinates?city=青岛市&county=市北区)     
 >>**digital/list**  
+`Paramaters` name.   
+`Examples` [?name=有限公司](http://100.64.137.141:8082/digital/list?name=有限公司)  
+`Notice` limit 20.     
 >>**digital/information**  
->>**digital/heatmap**  
+`Paramaters` id.  
+`Examples` [?id=1](http://100.64.137.141:8082/digital/information?id=1)    
+>>**digital/heatmap**    
+`Parameters` city(optional), county(optional).  
+`Examples` [?city=青岛市&county=市北区](http://100.64.137.141:8082/digital/heatmap?city=青岛市&county=市北区)    
 
->**digitalpark**  
+>**digitalpark**    
 >>**digitalpark/category**  
+`Parameters` none.     
 >>**digitalpark/coordinates**  
+`Parameters` city(optional).   
+`Examples` [?city=青岛市](http://100.64.137.141:8082/digitalpark/coordinates?city=青岛市)    
 >>**digitalpark/list**  
+`Paramaters` name.   
+`Examples` [?name=产业园](http://100.64.137.141:8082/digitalpark/list?name=产业园)  
+`Notice` limit 20.     
 >>**digitalpark/information**  
+`Paramaters` id.  
+`Examples` [?id=1](http://100.64.137.141:8082/digitalpark/information?id=1)     
 >>**digitalpark/heatmap**  
+`Parameters` city(optional).   
+`Examples` [?city=青岛市](http://100.64.137.141:8082/digitalpark/heatmap?city=青岛市)  
+
+>**hebei**  
+>>**hebei/category**  
+`Parameters` none.  
+>>**hebei/list**   
+`Paramaters` name.   
+`Examples` [?name=皮革](http://100.64.137.141:8082/hebei/list?name=皮革)    
+`Notice` limit 20.  
+>>**hebei/information**  
+`Paramaters` name.  
+`Examples` [?name=无极县皮革产业集群](http://100.64.137.141:8082/hebei/information?name=无极县皮革产业集群)  
+>>**hebei/statistic**  
+`Paramaters` type.  
+`Examples` [?type=制造业](http://100.64.137.141:8082/hebei/statistic?type=制造业)  
+
+>**fivehundred**    
+>>**fivehundred/coordinates**  
+`Parameters` none.    
+>>**fivehundred/list**   
+`Paramaters` name.     
+`Examples` [?name=有限公司](http://100.64.137.141:8082/fivehundred/list?name=有限公司)      
+`Notice` limit 20.    
+>>**fivehundred/information**   
+`Paramaters` id.   
+`Examples` [?id=1](http://100.64.137.141:8082/fivehundred/information?id=1)      
+>>**fivehundred/heatmap**  
+`Parameters` none.     
+   
+      
+    
