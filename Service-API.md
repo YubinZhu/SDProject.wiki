@@ -84,12 +84,14 @@ Spring Restful Service API (for version test-0.5)
 >>**hebei/category**  
 `Parameters` none.  
 >>**hebei/list**   
-`Paramaters` name.   
+`Paramaters` name, id.   
 `Examples` [?name=皮革](http://100.64.137.141:8082/hebei/list?name=皮革)    
+`Examples` [?id=1](http://100.64.137.141:8082/hebei/list?id=1)    
 `Notice` limit 20.  
 >>**hebei/information**  
-`Paramaters` name.  
+`Paramaters` name, id.  
 `Examples` [?name=无极县皮革产业集群](http://100.64.137.141:8082/hebei/information?name=无极县皮革产业集群)  
+`Examples` [?id=1](http://100.64.137.141:8082/hebei/information?id=1)  
 >>**hebei/statistic**  
 `Paramaters` type.  
 `Examples` [?type=制造业](http://100.64.137.141:8082/hebei/statistic?type=制造业)  
