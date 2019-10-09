@@ -1,4 +1,4 @@
-Spring Restful Service API (for version test-0.5)
+Spring Restful Service API (for version test-0.6)
 --
 >**listed**  
 >>**listed/category**  
