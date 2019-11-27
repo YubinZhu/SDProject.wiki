@@ -45,7 +45,7 @@ Spring Restful Service API (for version test-0.6)
 >>**shandong/heatmap**  
 `Parameters` city(optional), county(optional).  
 `Examples` [?city=青岛市&county=市北区](http://100.64.137.141:8082/shandong/heatmap?city=青岛市&county=市北区)  
->>**shandong/statistic**
+>>**shandong/statistic**  
 `Paramaters` None.           
 
 >**digital**    
@@ -102,9 +102,7 @@ Spring Restful Service API (for version test-0.6)
 `Paramaters` None.
     
 
->**fivehundred**  
->>**fivehundred/coordinates**
-`Parameters` none.    
+>**fivehundred**    
 >>**fivehundred/coordinates**  
 `Parameters` none.    
 >>**fivehundred/list**   
@@ -113,7 +111,9 @@ Spring Restful Service API (for version test-0.6)
 `Notice` limit 20.    
 >>**fivehundred/information**   
 `Paramaters` id.   
-`Examples` [?id=1](http://100.64.137.141:8082/fivehundred/information?id=1)      
+`Examples` [?id=1](http://100.64.137.141:8082/fivehundred/information?id=1)  
+>>**fivehundred/statistics**  
+`Parameters` none.            
 >>**fivehundred/heatmap**  
 `Parameters` none.     
 
