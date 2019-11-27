@@ -45,7 +45,7 @@ Spring Restful Service API (for version test-0.6)
 >>**shandong/heatmap**  
 `Parameters` city(optional), county(optional).  
 `Examples` [?city=青岛市&county=市北区](http://100.64.137.141:8082/shandong/heatmap?city=青岛市&county=市北区)  
->>**shandong/statistic**  
+>>**shandong/statistics**  
 `Paramaters` None.           
 
 >**digital**    
@@ -96,7 +96,7 @@ Spring Restful Service API (for version test-0.6)
 >>**hebei/statistic-old**  
 `Paramaters` type.  
 `Examples` [?type=制造业](http://100.64.137.141:8082/hebei/statistic?type=制造业)   
->>**hebei/statistic**  
+>>**hebei/statistics**  
 `Paramaters` None.  
 >>**hebei/heatmap**  
 `Paramaters` None.
